@@ -2,8 +2,8 @@
 // Created by Светослав Полохов on 29.11.2026.
 //
 
-#ifndef RECTANGLE_HPP
-#define RECTANGLE_HPP
+#ifndef SPBSPU_AAP_2026_5130904_60003_RECTANGLE_HPP
+#define SPBSPU_AAP_2026_5130904_60003_RECTANGLE_HPP
 #include "base-types.hpp"
 #include "shape.hpp"
 
@@ -21,4 +21,4 @@ private:
   rectangle_t rectangle_;
 };
 } // namespace polohov
-#endif
+#endif // SPBSPU_AAP_2026_5130904_60003_RECTANGLE_HPP
