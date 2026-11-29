@@ -2,8 +2,8 @@
 // Created by Светослав Полохов on 29.11.2026.
 //
 
-#ifndef SPBSPU_AAP_2026_5130904_60003_SHAPE_HPP
-#define SPBSPU_AAP_2026_5130904_60003_SHAPE_HPP
+#ifndef SHAPE_HPP
+#define SHAPE_HPP
 #include "base-types.hpp"
 namespace polohov {
 class Shape {
@@ -16,4 +16,4 @@ public:
   virtual void scale(double factor) = 0;
 };
 } // namespace polohov
-#endif // SPBSPU_AAP_2026_5130904_60003_SHAPE_HPP
+#endif
